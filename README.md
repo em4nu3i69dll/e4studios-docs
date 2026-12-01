@@ -28,3 +28,7 @@ La salida está en `docs/.vitepress/dist`.
 ## Contenido
 
 Estas guías cubren cuenta, instalación, actualizaciones y soporte. Las instrucciones específicas se incorporarán con cada recurso publicado.
+
+## Autoría y derechos
+
+Desarrollo propio de **Emanuel Nazareno Duarte (EM4NU3L69dll)**. Todos los derechos reservados. [Alcance y condiciones](AUTORIA.md).

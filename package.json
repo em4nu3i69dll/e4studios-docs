@@ -13,5 +13,7 @@
   },
   "overrides": {
     "vite": "6.4.5"
-  }
+  },
+  "author": "Emanuel Nazareno Duarte (EM4NU3L69dll)",
+  "license": "UNLICENSED"
 }
